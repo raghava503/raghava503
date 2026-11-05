@@ -1,6 +1,9 @@
 
 # 👨‍💻 About Me
 
+**Raghava**: aspiring full stack .NET developer
+[GitHub](https://github.com/raghava503) · [LinkedIn](https://linkedin.com/in/raghava-gudiwada-0b2bb4317)
+
 Hi, I'm Raghava — a passionate .NET developer who enjoys building scalable web applications and continuously improving technical skills. I love solving real-world problems through clean and efficient code.
 
 🚀 Technical Skills
